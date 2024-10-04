@@ -6,3 +6,4 @@ A partir de Java 8 Java se tratod e hacer mucho menos verboso, para ello se inco
         var nombres=new ArrayList<String>();
 
 ```
+Aqui el uso de la palabra var es para evitar verbosidad.
