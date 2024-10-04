@@ -8,4 +8,4 @@ A partir de Java 8 Java se tratod e hacer mucho menos verboso, para ello se inco
 ```
 Aqui el uso de la palabra var es para evitar verbosidad.
 
-En **Java 8** se agrego el uso de metodos estaticos en interfaces.
+En **Java 8** se agrego el uso de metodos estaticos en interfaces, siempre y cuando **tengan implementacion concreta**.
