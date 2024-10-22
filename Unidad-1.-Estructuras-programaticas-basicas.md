@@ -63,3 +63,4 @@ Los **no mutables** se declaran de la siguiente manera:
         };
 ```
 
+Los **arreglos mutables** se generan por medio de un conjunto de clases,  una de esas  clases principales es el **ArrayList**
