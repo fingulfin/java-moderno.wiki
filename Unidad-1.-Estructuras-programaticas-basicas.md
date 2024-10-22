@@ -25,5 +25,9 @@ d.  En que modulo se encuentra la clase String. Describe 3  metodos de esta clas
 2.  En la clase de Hola Mundo genera dos numero aleatorios con ayuda de la clase Random e imprimelos en pantalla
 3. En la clase Hola Mundo usa la clase String para imprimir el numero de caracteres que contiene la frase "Hola mundo".
 
+# Input Output
+
+La clase System  para leer o introducir valores a un programa de Java por medio de sus metodos **System.in** y su metodo **System.out**.
+
  
 
