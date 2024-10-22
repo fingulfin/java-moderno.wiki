@@ -52,4 +52,14 @@ En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutabl
 
 Los **no mutables** se declaran de la siguiente manera:
  
+```
+     
+        //Arreglos
+        String[] authors = {
+                "James Gosling",
+                "Bill Joy",
+                "Guy Steele",
+// agregar mas..
+        };
+```
 
