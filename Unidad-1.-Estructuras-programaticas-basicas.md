@@ -45,5 +45,11 @@ public static void main(String[] args) {
 **Ejercicios**
 1.  Agrega al programa anterior el codigo para leer un entero, un flotante y un booleano
 2. Investiga que diferencia hay entre el metodo **next()** y **nextLine()** de la clase **Scanner**.
+
+# Arreglos
+
+En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutables**.
+
+Los **no mutables** se declaran de la siguiente manera:
  
 
