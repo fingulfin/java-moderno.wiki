@@ -44,6 +44,6 @@ public static void main(String[] args) {
 ````
 **Ejercicios**
 1.  Agrega al programa anterior el codigo para leer un entero, un flotante y un booleano
-2. Investiga que diferencia hay entre el metodo **next()** y **nextLine()**
+2. Investiga que diferencia hay entre el metodo **next()** y **nextLine()** de la clase **Scanner**.
  
 
