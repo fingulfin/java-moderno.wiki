@@ -31,5 +31,19 @@ La clase System se usar para iteraccionar de forma simple con Java , sirve para 
 
 ## Leer datos
 
+Para leer los datos nos ayudamos de la clase [Scanner](https://docs.oracle.com/en/java/javase/17/docs/api///java.base/java/util/Scanner.html), de la siguiente manera, en donde la palabra reservada **var** se usa para definir una variable en la nueva version de Java y al momento de asignar se genera un objeto del tipo que indique el constructor, en este caso de tipo **Scanner**.
+````
+public static void main(String[] args) {
+        System.out.println("Homa mundo");
+        System.out.println("Introduce una palabra seguida de enter:");
+        var in=new Scanner(System.in);
+        var palabra=in.next();
+        System.out.println("La palabra que escribiste es:"+palabra);
+
+    }
+````
+**Ejercicios**
+1.  Agrega al programa anterior el codigo para leer un entero, un flotante y un booleano
+2. Investiga que diferencia hay entre el metodo **next()** y **nextLine()**
  
 
