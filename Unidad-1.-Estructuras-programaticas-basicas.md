@@ -74,6 +74,17 @@ Java tiene este operador condicional, cuya estructura es la siguiente:
 
 *expresion boolena* **?** *expresion true* **:**  *expresion false*
 
+Ejemplo:
+
+````
+ //Ejemplo de operador Ternario condicional, el resultado final se asigna a lo que desees.
+       var a=5;
+       var b=6;
+       var c=10;
+
+     c=  a<b? a:c;
+````
+
 ## Arreglos
 
 En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutables**.
