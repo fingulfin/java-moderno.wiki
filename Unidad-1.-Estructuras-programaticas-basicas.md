@@ -91,6 +91,15 @@ Ejemplo:
         int minNum = (num1 < num2 ? num1 : num2);
 ````
 
+## Sentencias
+
+En Java una **sentencia** es una accion realizada en un programa, por ejemplo la asignacion de la suma de dos numeros, la impresion de un mensaje tipo **Hola mundo"" son ambos ejemplos de sentencias. En Java las sentencias son de 3 tipos:
+* Sentencias de declaracion
+* Expresiones
+* Control de flujo
+
+
+
 ## Arreglos
 
 En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutables**.
