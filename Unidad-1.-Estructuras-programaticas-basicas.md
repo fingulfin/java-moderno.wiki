@@ -77,12 +77,18 @@ Java tiene este operador condicional, cuya estructura es la siguiente:
 Ejemplo:
 
 ````
- //Ejemplo de operador Ternario condicional, el resultado final se asigna a lo que desees.
+   //Ejemplo de operador Ternario condicional, el resultado final se asigna a lo que desees.
        var a=5;
        var b=6;
        var c=10;
 
      c=  a<b? a:c;
+     
+     //Otro ejemplo de Ternario
+        int num1 = 50;
+        int num2 = 25;
+    // Asignamos  num2 a minNum, porque num2 es menor que num1
+        int minNum = (num1 < num2 ? num1 : num2);
 ````
 
 ## Arreglos
