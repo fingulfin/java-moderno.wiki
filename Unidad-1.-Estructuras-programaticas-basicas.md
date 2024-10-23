@@ -70,7 +70,7 @@ Ejemplo de operador Unario y Binario
 ## Operador Ternaio
 
 Java tiene este operador condicional, cuya estructura es la siguiente:
-*expresion boolena ? expresion true: expresion false*
+*expresion boolena* **?** *expresion true* **:**  *expresion false*
 
 ## Arreglos
 
