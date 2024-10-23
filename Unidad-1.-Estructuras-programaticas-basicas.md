@@ -58,11 +58,14 @@ Si un operador toma un operando se denomina **unario**, si toma dos, se denomina
 Ejemplo de operador Unario y Binario
 
 ````
-![image](https://github.com/user-attachments/assets/9998f41e-8bfd-4fd6-8e5f-89e72768fb31)
 
+        var x=0;
+        //Ejemplo de operador unario ++ y el operando es la variable x.
+        x++;
+       //Ejemplo de operador binario es la + donde los operandos son el 5 y el 10
+       var y=+5+10;
 
 ````
-
 
 ## Arreglos
 
