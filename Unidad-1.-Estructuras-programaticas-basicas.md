@@ -55,13 +55,11 @@ Por lo tanto hay operadores de tipo:
 
 Si un operador toma un operando se denomina **unario**, si toma dos, se denomina **binario** y tres **ternario**
 
-Ejemplo de operador Unario
+Ejemplo de operador Unario y Binario
 
 ````
+![image](https://github.com/user-attachments/assets/9998f41e-8bfd-4fd6-8e5f-89e72768fb31)
 
-        var x=0;
-        //Operador unario es ++ y el operando es la variable x.
-        x++; 
 
 ````
 
