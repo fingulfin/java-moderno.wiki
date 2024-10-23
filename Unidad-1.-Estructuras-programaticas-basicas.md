@@ -67,6 +67,11 @@ Ejemplo de operador Unario y Binario
 
 ````
 
+## Operador Ternaio
+
+Java tiene este operador condicional, cuya estructura es la siguiente:
+*expresion boolena ? expresion true: expresion false*
+
 ## Arreglos
 
 En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutables**.
