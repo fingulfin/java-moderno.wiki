@@ -107,13 +107,20 @@ Como su nombre lo indica se utilizan para declarar vaiables, en la nueva version
        var d=new Random();
 ````
 
-### Expresiones
-Las expresiones en Java consisten en literales, operadores, variables e invocacion de metodos Son los bloques constructores de un programa en Java. Una expresion se **evalua** y la evaluacion puede generar un valor. Una expresion siempre tiene un tipo y este puede ser **void**, incluso si es la invocacion de un metodo cuyo tipo de retorno es void. Los siguientes son algunos ejemplos.
+### Sentencias de tipo Expresiones
+Las sentencias de tipo expresiones en Java consisten en literales, operadores, variables e invocacion de metodos Son los bloques constructores de un programa en Java. Una sentencia de tipo expresion se **evalua** y la evaluacion puede generar un valor. Una expresion siempre tiene un tipo y este puede ser **void**, incluso si es la invocacion de un metodo cuyo tipo de retorno es void. Los siguientes son algunos ejemplos.
 
-* 19+6;
+* y=19+6;
 * num++;
 * System.out.println("Hello")
 * new String("Hello")
+
+No todas las expresiones son sentencia de tipo expresion, para que estas sean asi deben ser evaluadas a algo, si no e asi simplemente so expresiones como por ejemplo la siguiente es solo una expresion'
+* x+y;
+
+
+### Sentencias de Control de  Flujo
+ Este tipo de sentencias son aquellas en donde interviene un **if**, un **for** o la combinacion de ellos y que pueden modificar el control de fluj de un programa.
 
 ## Arreglos
 
