@@ -98,7 +98,22 @@ En Java una **sentencia** es una accion realizada en un programa, por ejemplo la
 * Expresiones
 * Control de flujo
 
+### Sentencias de declaracion
+Como su nombre lo indica se utilizan para declarar vaiables, en la nueva version 17 de Java se acepta la declaracion con la palabra reservada **var**, a continuacion se muestran algunos ejemplos.
+````
+ var a=5;
+       int b=6;
+       var c=10;
+       var d=new Random();
+````
 
+### Expresiones
+Las expresiones en Java consisten en literales, operadores, variables e invocacion de metodos Son los bloques constructores de un programa en Java. Una expresion se **evalua** y la evaluacion puede generar un valor. Una expresion siempre tiene un tipo y este puede ser **void**, incluso si es la invocacion de un metodo cuyo tipo de retorno es void. Los siguientes son algunos ejemplos.
+
+* 19+6;
+* num++;
+* System.out.println("Hello")
+* new String("Hello")
 
 ## Arreglos
 
