@@ -153,8 +153,15 @@ Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se 
 * Usando el ciclo for estandar
 * Usando el ciclo for mejorado
 
-## La Clase Arrays y los arreglos
-La clase **Arrays** tiene muchos metodos y propiedades que nos van a ayudar a realiar muchas funcionalidades importantes en los areglos.
+## La Clase Arrays y los arreglos no mutables
+La clase **Arrays** tiene muchos metodos y propiedades que nos van a ayudar a realizar muchas funcionalidades importantes en los areglos.
+El metodo **sort** que esta sobrecargado sirve para el **ordenamiento** de los elementos de un arrglo. A continuacion veremos uno ejemplos.
+
+# Arreglos mutables
+Los arreglos mutables son aquellos en lo que no es necesario indicar el tama@o del arreglo al crearlo. Existen varias clases en Java para generar este tipo de arreglos. A coninuacion veremos esas clases y ejemplo de arreglos creados  partir de ellas.
+
+## Clase ArrayList
+
 Para poder intender esta clase y sus metodos primero hay que entender lo que es un **Predicado** en Java.
 
 El concepto de **Predicado** en Java proviene de la definicio matematica de lo que es un  predicado.
@@ -164,6 +171,9 @@ En Java existe precisamente esa interface que se llama **Predicate** que contine
 Aqui puedes veificar la informacion  de dica interface. [en la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Predicate.html)
 
 La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, puedes ver esta clase en [la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html). A continuacion veremos los principales metodos de esta clase y ejemplificaremos su uso.
+
+
+
 
 
 
