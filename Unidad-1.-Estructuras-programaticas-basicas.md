@@ -155,5 +155,13 @@ Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se 
 
 ## La Clase Array y los arreglos
 La clase **Array** tiene muchos metodos y propiedades que nos van a ayudar a realiar muchas funcionalidades importantes en los areglos.
+Para poder intender esta clase y sus metodos primero hay que entender lo que es un **Predicado** en Java.
+
+El concepto de **Predicado** en Java proviene de la definicio matematica de lo que es un  predicado.
+En matematicas un **predicado** es un tipo de funcion especial, en la que se porporciona a la funcion de predicado como argumento un objeto y el metodo ejecuta una condicion. Si la condicion se cumple el metodo regresa **true** y si la condicion no se cumple el metodo regresa **false**.
+
+En Java existe precisamente esa interface que se llama **Predicate** que contine el metodo **test(Object o)** que recibe como argumento un objeto y ya en la  implementacion se debe de definir la condicion sobre la cual se va a probar el objeto. Su tipo de retorno es un **boolean**, que depender suvalor de si el objeto pasa o no la prueba.
+Aqui puedes veificar la informacion  de dica interface. [en la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Predicate.html)
+
 
 Los **arreglos mutables** se generan por medio de un conjunto de clases,  una de esas  clases principales es el **ArrayList**
