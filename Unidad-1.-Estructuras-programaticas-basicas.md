@@ -122,7 +122,7 @@ No todas las expresiones son sentencia de tipo expresion, para que estas sean as
 ### Sentencias de Control de  Flujo
  Este tipo de sentencias son aquellas en donde interviene un **if**, un **for** o la combinacion de ellos y que pueden modificar el control de fluj de un programa.
 
-## Arreglos
+##  Arreglos
 
 En Java existen diferentes tipos de arreglos: Los **no mutables** y los **mutables**.
 
@@ -131,6 +131,8 @@ Los **no mutables** se declaran de la siguiente manera:
 ```
      
         //Arreglos
+int[] empId = new int[5]; // Un arreglo de 5 elementos
+//Tambien puede generar arreglos con datos de inicio:
         String[] authors = {
                 "James Gosling",
                 "Bill Joy",
@@ -138,5 +140,8 @@ Los **no mutables** se declaran de la siguiente manera:
 // agregar mas..
         };
 ```
+Un arrglo es tratado como objeto, incluidos los de datos primitivos, por ello cualquier  dato que tu accedas de el ya tendra una valor inicial  de defecto
+
+** Ejercicio: Crea una clase main que se llame **ArreglosUno**, genera deno del metodo main 3 arreglos de tamaño 3, uno de enteros, uno  de flotantes y uno de Strings y verifica que valor tienen en su elemento 0 cada uno de los arreglos.
 
 Los **arreglos mutables** se generan por medio de un conjunto de clases,  una de esas  clases principales es el **ArrayList**
