@@ -142,6 +142,6 @@ int[] empId = new int[5]; // Un arreglo de 5 elementos
 ```
 Un arrglo es tratado como objeto, incluidos los de datos primitivos, por ello cualquier  dato que tu accedas de el ya tendra una valor inicial  de defecto
 
-** Ejercicio: Crea una clase main que se llame **ArreglosUno**, genera deno del metodo main 3 arreglos de tamaño 3, uno de enteros, uno  de flotantes y uno de Strings y verifica que valor tienen en su elemento 0 cada uno de los arreglos.
+### Ejercicio: Crea una clase main que se llame **ArreglosUno**, genera deno del metodo main 3 arreglos de tamaño 3, uno de enteros, uno  de flotantes y uno de Strings y verifica que valor tienen en su elemento 0 cada uno de los arreglos.
 
 Los **arreglos mutables** se generan por medio de un conjunto de clases,  una de esas  clases principales es el **ArrayList**
