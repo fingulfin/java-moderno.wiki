@@ -148,7 +148,8 @@ Un arreglo es tratado como objeto, incluidos los de datos primitivos, por ello c
 ## Propiedad **length** e iteracion de arreglos
 Por medio de esta propiedad **length** podemos saber el tamaño de los arreglos. Los arreglos tambien los podemos iterar o recorrer usando el ciclo for estandar y el ciclo for mejorado.
 
-### Ejercicio. Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se imprima el valor de elemento iterado recorrido.
+### Ejercicio. 
+Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se imprima el valor de elemento iterado recorrido.
 * Usando el ciclo for estandar
 * Usando el ciclo for mejorado
 
