@@ -19,7 +19,11 @@ En matematicas un **predicado** es un tipo de funcion especial, en la que se por
 En Java existe precisamente esa interface que se llama **Predicate** que contine el metodo **test(Object o)** que recibe como argumento un objeto y ya en la  implementacion se debe de definir la condicion sobre la cual se va a probar el objeto. Su tipo de retorno es un **boolean**, que depender suvalor de si el objeto pasa o no la prueba.
 Aqui puedes veificar la informacion  de dica interface. [en la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Predicate.html)
 
-La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, puedes ver esta clase en [la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html). A continuacion veremos los principales metodos de esta clase y ejemplificaremos su uso.
+La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, puedes ver esta clase en [la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html).
 
+## Streams y la API de Streams
+
+
+Streams es una API que nos va a ayudar para hacer una serie de operaciones sobre los arreglos mutables [puedes ver su documentacion aqui](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Stream.html)
 
 
