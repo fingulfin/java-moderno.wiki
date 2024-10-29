@@ -153,25 +153,6 @@ Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se 
 * Usando el ciclo for estandar
 * Usando el ciclo for mejorado
 
-## La Clase Arrays y los arreglos no mutables
-La clase **Arrays** tiene muchos metodos y propiedades que nos van a ayudar a realizar muchas funcionalidades importantes en los areglos.
-El metodo **sort** que esta sobrecargado sirve para el **ordenamiento** de los elementos de un arrglo. A continuacion veremos uno ejemplos. 
-El metodo comparing de la interface Comparator nos ayuda a ordenar por un atributo, si el arreglo contien objetos referenciados por ejemplo, de una clase **Trabajador** pordemos comparar por  el sueldo. [aqui puedes ver la documentacion del metodo comparing](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Comparator.html#comparing(java.util.function.Function)).
-
-# Arreglos mutables
-Los arreglos mutables son aquellos en lo que no es necesario indicar el tama@o del arreglo al crearlo. Existen varias clases en Java para generar este tipo de arreglos. A coninuacion veremos esas clases y ejemplo de arreglos creados  partir de ellas.
-
-## Clase ArrayList
-
-Para poder intender esta clase y sus metodos primero hay que entender lo que es un **Predicado** en Java.
-
-El concepto de **Predicado** en Java proviene de la definicio matematica de lo que es un  predicado.
-En matematicas un **predicado** es un tipo de funcion especial, en la que se porporciona a la funcion de predicado como argumento un objeto y el metodo ejecuta una condicion. Si la condicion se cumple el metodo regresa **true** y si la condicion no se cumple el metodo regresa **false**.
-
-En Java existe precisamente esa interface que se llama **Predicate** que contine el metodo **test(Object o)** que recibe como argumento un objeto y ya en la  implementacion se debe de definir la condicion sobre la cual se va a probar el objeto. Su tipo de retorno es un **boolean**, que depender suvalor de si el objeto pasa o no la prueba.
-Aqui puedes veificar la informacion  de dica interface. [en la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/Predicate.html)
-
-La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, puedes ver esta clase en [la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html). A continuacion veremos los principales metodos de esta clase y ejemplificaremos su uso.
 
 
 
