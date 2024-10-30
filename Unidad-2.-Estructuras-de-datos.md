@@ -21,9 +21,9 @@ Aqui puedes veificar la informacion  de dica interface. [en la documentacion ofi
 
 La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, puedes ver esta clase en [la documentacion oficial](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html).
 
-## Streams y la API de Streams
+## Streams y la API de Stream
 
 
-Streams es una API que nos va a ayudar para hacer una serie de operaciones sobre los arreglos mutables [puedes ver su documentacion aqui](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Stream.html)
+Stream es una API que nos va a ayudar para hacer una serie de operaciones sobre los arreglos mutables [puedes ver su documentacion aqui](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Stream.html)
 
 
