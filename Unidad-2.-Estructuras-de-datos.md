@@ -26,4 +26,19 @@ La clase **Arrays**, sirve, como mencionamos, para trabajar con los arreglos, pu
 
 Stream es una API que nos va a ayudar para hacer una serie de operaciones sobre los arreglos mutables [puedes ver su documentacion aqui](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Stream.html)
 
+Esta aAPI nos va a ayudar para realizar acciones las siguientes aciones:
+* filter
+* skip
+* limit
+* distinct
+* sorted
+* map
+* dropWhile
+* takeWhile
+
+
+
+
+
+
 
