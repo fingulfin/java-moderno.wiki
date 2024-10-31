@@ -36,6 +36,15 @@ Esta aAPI nos va a ayudar para realizar acciones las siguientes aciones:
 * dropWhile
 * takeWhile
 
+Ejemplo: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **stream()** sobre el, el cual lo tienen por defecto los ArrayList, e invocamos el  metodo **count()**.
+```
+   //Generamos un Stream basico
+        List<String> frutas= Arrays.asList( "manzana", "durazno", "platano", "fresa", "zapote","mamey");
+  // Vamos a invcar uno de los metodos de Strea,
+        System.out.println(frutas.stream().count());
+
+```
+
 
 
 
