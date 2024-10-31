@@ -50,6 +50,11 @@ Ejemplo: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **str
 
 ```
 
+     //Algunos metodos de Stream son intermedios, es decir nos devuelen otro Stream
+         List<String> frutas2=frutas.stream().limit(2).collect(Collectors.toList());
+         
+
+
 ```
 
 
