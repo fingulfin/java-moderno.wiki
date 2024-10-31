@@ -46,7 +46,11 @@ Ejemplo: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **str
 ```
  Al ejecutar vemos que el metodo **count()** nos devuelve el numero de elementos. Sin embargo al invocar el metodo **stream()** sobre otros metodos vemos que no nos devuelven un valor que esperariamos, sino que nos devuelve otro **Stream**, a estos metodos les llamamos **metodos intermedios** y paara poder tener un valor concreto a lo que esperamos tendremos que invocar el metodo **collect()**, el cual nos dara ya una salida, tal  como se muestra en la siguiente figura y ejemplo.
 
-![image](https://github.com/user-attachments/assets/7c3fb537-04ff-4be1-9c4c-9c0fb108d0af)
+![image](https://github.com/user-attachments/assets/8c7b08c7-b6b6-4067-a303-f3b9fa31be9c)
+
+```
+
+```
 
 
 
