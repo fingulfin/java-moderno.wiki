@@ -57,8 +57,17 @@ Ejemplo: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **str
 
 ```
 
+Estos metodos intermedios pueden irse acumulando e invocarse uno a uno,  hasta invocar el metodo terminal **collect(Collectors.toList())**. Lo anterior se ilistra en el siguiente ejemplo.
+```
+ //Los metodos intermedios son acumulables o stackeables, hasta que se invoca el metodo teminal
+        frutas.stream().limit(4)
+                        .sorted()
+                        .collect(Collectors.toList());
 
 
+```
+
+Algunos metodos como el **sort()** estan sobrecargados para su personalizacion. En este metodo podemos indicar por ejemplo, un atributo por el cual se vaya a establecer el ordenamiento como en el siguiente ejemplo.
 
 
 
