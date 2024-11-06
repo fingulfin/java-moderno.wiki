@@ -6,7 +6,7 @@ Los arreglos mutables son aquellos en lo que no es necesario indicar el tama@o d
 
 ## Clase ArrayList
 
-Para poder entender esta clase y sus metodos primero hay que entender lo que es un **Predicado** en Java.
+Para poder entender esta clase y sus metodos, asi como las operaciones que podemos hacer con los arreglos no mutables,  primero hay que entender lo que es un **Predicado** en Java.
 
 El concepto de **Predicado** en Java proviene de la definicion matematica de lo que es un  predicado.
 En matematicas un **predicado** es un tipo de funcion especial, en la que se porporciona a la funcion de predicado como argumento un objeto y el metodo ejecuta una condicion. Si la condicion se cumple el metodo regresa **true** y si la condicion no se cumple el metodo regresa **false**.
