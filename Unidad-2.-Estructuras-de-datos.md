@@ -2,9 +2,16 @@
 
 
 ## La Clase Arrays y los arreglos no mutables
-La clase **Arrays** tiene muchos metodos y propiedades que nos van a ayudar a realizar muchas funcionalidades importantes en los areglos.
-El metodo **sort** que esta sobrecargado sirve para el **ordenamiento** de los elementos de un arrglo. A continuacion veremos uno ejemplos. 
+La clase **Arrays** tiene muchos metodos y propiedades, [aqui puedes ver la documentacion oficial de la clase Arrays](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Arrays.html), y que nos van a ayudar a realizar muchas funcionalidades importantes en los areglos.
+El metodo **sort** que esta sobrecargado, sirve para el **ordenamiento** de los elementos de un arreglo. A continuacion veremos uno ejemplos. 
 El metodo comparing de la interface Comparator nos ayuda a ordenar por un atributo, si el arreglo contien objetos referenciados por ejemplo, de una clase **Trabajador** pordemos comparar por  el sueldo. [aqui puedes ver la documentacion del metodo comparing](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Comparator.html#comparing(java.util.function.Function)).
+
+## Ejercicio
+ Crea en una clase que se llame **Arreglos1** los siguientes dos arreglos.
+```
+        int[] numeros = {8,2,6,3,-4,5,0};
+       String[]nombres={"Juan", "Pedro", "Zacarias", "Armando", "Gerardo", "Roberto"};
+```
 
 # Arreglos mutables
 Los arreglos mutables son aquellos en lo que no es necesario indicar el tama@o del arreglo al crearlo. Existen varias clases en Java para generar este tipo de arreglos. A coninuacion veremos esas clases y ejemplo de arreglos creados  partir de ellas.
