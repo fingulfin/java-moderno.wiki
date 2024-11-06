@@ -143,7 +143,7 @@ int[] empId = new int[5]; // Un arreglo de 5 elementos
 Un arreglo es tratado como objeto, incluidos los de datos primitivos, por ello cualquier  dato que tu accedas de el ya tendra una valor inicial  de defecto
 
 ### Ejercicio
- Crea una clase main que se llame **ArreglosUno**, genera deno del metodo main 3 arreglos de tamaño 3, uno de enteros, uno  de flotantes y uno de Strings y verifica que valor tienen en su elemento 0 cada uno de los arreglos.
+ Crea una clase main que se llame **ArreglosUno**, genera dentro del metodo main 3 arreglos de tamaño 3, uno de enteros, uno  de flotantes y uno de Strings y verifica que valor tienen en su elemento 0 cada uno de los arreglos.
 
 ## Propiedad **length** e iteracion de arreglos
 Por medio de esta propiedad **length** podemos saber el tamaño de los arreglos. Los arreglos tambien los podemos iterar o recorrer usando el ciclo for estandar y el ciclo for mejorado.
@@ -152,6 +152,8 @@ Por medio de esta propiedad **length** podemos saber el tamaño de los arreglos.
 Iterar los tres arreglos de la clase ArreglosUno , haz que en cada iteracion se imprima el valor de elemento iterado recorrido.
 * Usando el ciclo for estandar
 * Usando el ciclo for mejorado
+
+
 
 
 
