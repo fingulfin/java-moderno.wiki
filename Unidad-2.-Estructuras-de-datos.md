@@ -69,6 +69,13 @@ Estos metodos intermedios pueden irse acumulando e invocarse uno a uno,  hasta i
 
 Algunos metodos como el **sort()** estan sobrecargados para su personalizacion. En este metodo podemos indicar por ejemplo, un atributo por el cual se vaya a establecer el ordenamiento como en el siguiente ejemplo.
 
+## Ejercicio
+ Crea un arreglo de tipo ArrayList de los meses del año de forma desordenada. Usa los metodos disponibles para:
+* Ordenarlos de forma ascendente
+* Ordenarlos de forma descendente
+
+
+
 
 
 
