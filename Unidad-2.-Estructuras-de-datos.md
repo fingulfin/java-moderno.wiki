@@ -31,14 +31,27 @@ Esta aAPI nos va a ayudar para realizar acciones las siguientes aciones:
 * dropWhile
 * takeWhile
 
-Ejemplo: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **stream()** sobre el, el cual lo tienen por defecto los ArrayList, e invocamos el  metodo **count()**.
-```
-   //Generamos un Stream basico
-        List<String> frutas= Arrays.asList( "manzana", "durazno", "platano", "fresa", "zapote","mamey");
-  // Vamos a invcar uno de los metodos de Strea,
-        System.out.println(frutas.stream().count());
+Ejemplo 1: Crear un ArrayList de **frutas**. Luego vamos a invocar el metodo **stream()** sobre el, el cual lo tienen por defecto los ArrayList, e invocamos el  metodo **count()**.
+
+Ejemplo 2: Crear un Arreglo mutable de los planetas. Luego invocamos el metodo **stream()** sobbre el y contamos los elementtos que este tiene usando el metodo **count()**. 
+Puedes observar que en ambos tipos de arreglos existe el mismo metodo **stream()** para aplicar metodos intermedios
 
 ```
+ 
+      //Generamos 3 arreglos: dos no mutables y uno mutable
+        int[] numeros = {8,2,6,3,-4,5,0};
+       String[]nombres={"Juan", "Pedro", "Zacarias", "Armando", "Gerardo", "Roberto"};
+       List<String> planetas= Arrays.asList("mercurio", "venus", "tierra", "marte","jupiter", "saturno","urano", "neptuno", "pluton");
+
+       //incovamos sobre los 3 un stream
+        System.out.println("-----"+ Arrays.stream(numeros).count());
+        System.out.println("-----"+Arrays.stream(nombres).count());
+        System.out.println("-----"+planetas.stream().count());
+
+      
+
+```
+En los dos primeros casos que son con arreglos **no mutables** accedemos al **stream** mediante la clase **Arrays**, mientras que en el tercer caso nos apoyamos directamente del arreglo mutable para invocar el metodo **stream()**
  Al ejecutar vemos que el metodo **count()** nos devuelve el numero de elementos. Sin embargo al invocar el metodo **stream()** sobre otros metodos vemos que no nos devuelven un valor que esperariamos, sino que nos devuelve otro **Stream**, a estos metodos les llamamos **metodos intermedios** y paara poder tener un valor concreto a lo que esperamos tendremos que invocar el metodo **collect()**, el cual nos dara ya una salida, tal  como se muestra en la siguiente figura y ejemplo.
 
 ![image](https://github.com/user-attachments/assets/8c7b08c7-b6b6-4067-a303-f3b9fa31be9c)
