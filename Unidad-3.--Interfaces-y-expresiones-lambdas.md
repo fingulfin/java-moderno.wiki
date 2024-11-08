@@ -3,7 +3,12 @@ Una interface es una estructura muy parecida a una clase.  Las interfaces son un
 
 # Expresiones Lambda
 
-Las expresiones lambda tienen que ver con la programacion funcional, la cual esta teniendo mucha importancia desde que se ha  puesto de moda en el derrollo de apps la programacion reactiva.  Java contiene las  herramientas para que se tenga un puente de union entre el paradigma **Orientado a Objetos** y el paradigma **Funcional**.
+Las expresiones **lambda** son **objetos** y se ejecutan al ejecutar su unico metodo abstracto, recordemos que una expresion es un conjunto de operaiones, metodos que son evalaudos y producen un valor. **Una expresion lambda implementa una Interface Funcional**.
+
+
+
+
+, la cual esta teniendo mucha importancia desde que se ha  puesto de moda en el derrollo de apps la programacion reactiva.  Java contiene las  herramientas para que se tenga un puente de union entre el paradigma **Orientado a Objetos** y el paradigma **Funcional**.
 ## Reglas de las **interfaces**
 * Una interface contiene metodos implicitamente abstractos que deben ser implementados por las clases que las implementan.
 * Una interface puede contene metodos estaticos
