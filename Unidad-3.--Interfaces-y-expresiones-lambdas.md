@@ -4,6 +4,7 @@ Una interface es una estructura muy parecida a una clase.  Las interfaces son un
 # Expresiones Lambda
 
 Las expresiones **lambda** son **objetos** y se ejecutan al ejecutar su unico metodo abstracto, recordemos que una expresion es un conjunto de operaiones, metodos que son evalaudos y producen un valor. **Una expresion lambda implementa una Interface Funcional**. Esto significa que una expresion lambda esta referenciada. Si deseas que tu metodo reciba una expresion lambda debe de tener un parametro que sea una interface funcional. La interface funcional debe ser la parte derecha de la lambda.
+Un punto muy importante es que **Las Intefaces Funcionales tienen un Unico Metodo Abstracto(Single Abstract Method, SAM)**, es este metodo sin importar el nombre que le des, el que se invoca cuando ejectutas la lambda.
 
 
 
